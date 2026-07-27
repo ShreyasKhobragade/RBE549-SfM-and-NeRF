@@ -49,6 +49,22 @@ To run Phase 1, you must download the dataset and place it in the `Phase1/` fold
 
 Phase 2 implements a neural view synthesis framework that represents a 3D scene continuously using a neural network.
 
+### Rendered Outputs (Synthetic & Custom Novel View Synthesis)
+
+Here are the comparison results of novel view synthesis with and without positional encoding:
+
+| **Lego (With Positional Encoding)** | **Lego (No Positional Encoding)** |
+|:---:|:---:|
+| ![Lego NeRF](./Phase2/NeRF_lego.gif) | ![Lego NeRF No Pos](./Phase2/NeRF_lego_no_pos.gif) |
+
+| **Ship (With Positional Encoding)** | **Ship (No Positional Encoding)** |
+|:---:|:---:|
+| ![Ship NeRF](./Phase2/NeRF_ship.gif) | ![Ship NeRF No Pos](./Phase2/NeRF_ship_nopos.gif) |
+
+| **Custom Scene (With Positional Encoding)** |
+|:---:|
+| ![Custom NeRF](./Phase2/NeRF_custom.gif) |
+
 ### Features
 - **Two Network Architectures:**
   - `NeRFmodel`: Uses positional encoding for spatial coordinates (high-frequency detail) and viewing directions.
@@ -117,8 +133,4 @@ To run the pipeline on custom datasets, download the `Data_custom` folder from t
   python extra_credit.py --mode test
   ```
 
----
 
-## Authors
-- **Shreyas Devdatta Khobragade** - MS in Robotics Engineering, Worcester Polytechnic Institute (skhobragade@wpi.edu)
-- **Neel Girish Bahadarpurkar** - MS in Robotics Engineering, Worcester Polytechnic Institute (nbahadarpurkar@wpi.edu)
