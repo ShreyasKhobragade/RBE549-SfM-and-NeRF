@@ -1,0 +1,16 @@
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Phase 1 Data (large datasets)
+Phase1/P2Data/
+Phase1/Data/IntermediateOutputImages/
+
+# Phase 2 Data & Checkpoints (large synthetic datasets and binaries)
+Phase2/Data/
+Phase2/Data_custom/
+Phase2/Checkpoints/
+Phase2/image_lego/
+Phase2/image_testing/
+Phase2/logs/
